@@ -12,6 +12,7 @@ public class Car {
     public void car()
     {
         System.out.println("Car");
+        System.out.println("sahithi");
         
     }
 }
